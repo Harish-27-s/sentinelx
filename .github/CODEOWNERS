@@ -1,1 +1,33 @@
-/* Placeholder file for CODEOWNERS */
+# ---------------------------------------
+# SentinelX – CODEOWNERS
+# ---------------------------------------
+# These users will automatically be requested
+# to review any pull request that modifies
+# the corresponding files or directories.
+# ---------------------------------------
+
+# Main owner of the full repository
+* @Harish-27-s
+
+# Agent (Python)
+agent/python/ @Harish-27-s
+
+# PowerShell checks
+agent/windows/checks/ @Harish-27-s
+
+# Rollback system
+agent/windows/rollback/ @Harish-27-s
+
+# Controller API & Dashboard
+controller/ @Harish-27-s
+
+# Documentation
+docs/ @Harish-27-s
+
+# GitHub CI/CD
+.github/workflows/ @Harish-27-s
+
+# Security-sensitive sections (explicit ownership)
+agent/python/registry_utils.py @Harish-27-s
+agent/python/remediation.py    @Harish-27-s
+agent/python/drift_detector.py @Harish-27-s
