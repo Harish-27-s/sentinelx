@@ -1,1 +1,116 @@
-CheckID,Description,ExpectedValue,Category
+check_id,title,registry_path,expected_value,severity,category,notes
+WIN-001,Disable Guest Account,HKLM:\SAM\...,Disabled,High,Account Policy,placeholder
+WIN-002,Disable Administrator Account if unused,HKLM:\SAM\...,Disabled,High,Account Policy,placeholder
+WIN-003,Enforce Password Complexity,HKLM:\SYSTEM\...,1,High,Password Policy,placeholder
+WIN-004,Minimum Password Length,HKLM:\SYSTEM\...,12,High,Password Policy,placeholder
+WIN-005,Maximum Password Age,HKLM:\SYSTEM\...,60,Medium,Password Policy,placeholder
+WIN-006,Minimum Password Age,HKLM:\SYSTEM\...,1,Medium,Password Policy,placeholder
+WIN-007,Password History Count,HKLM:\SYSTEM\...,24,Medium,Password Policy,placeholder
+WIN-008,Account Lockout Threshold,HKLM:\SYSTEM\...,5,High,Account Lockout Policy,placeholder
+WIN-009,Account Lockout Duration,HKLM:\SYSTEM\...,15,Medium,Account Lockout Policy,placeholder
+WIN-010,Lockout Reset Time,HKLM:\SYSTEM\...,15,Medium,Account Lockout Policy,placeholder
+WIN-011,Disable LM Hash Storage,HKLM:\SYSTEM\...,1,High,Authentication,placeholder
+WIN-012,Disable Anonymous SID Enumeration,HKLM:\SYSTEM\...,1,High,Authentication,placeholder
+WIN-013,Disable Anonymous SAM Enumeration,HKLM:\SYSTEM\...,1,High,Authentication,placeholder
+WIN-014,Do Not Store LAN Manager Hash Value,HKLM:\SYSTEM\...,1,High,Authentication,placeholder
+WIN-015,Disable Remote Registry Service,HKLM:\SYSTEM\...,0,High,Services,placeholder
+WIN-016,Disable RDP if not needed,HKLM:\SYSTEM\...,0,High,Remote Desktop,placeholder
+WIN-017,Enforce Network Level Authentication for RDP,HKLM:\SYSTEM\...,1,High,Remote Desktop,placeholder
+WIN-018,Disable Guest Access to SMB Shares,HKLM:\SYSTEM\...,0,High,SMB,placeholder
+WIN-019,Disable SMBv1,HKLM:\SYSTEM\...,0,High,SMB,placeholder
+WIN-020,Enable SMB Signing,HKLM:\SYSTEM\...,1,High,SMB,placeholder
+WIN-021,Disable Null Sessions,HKLM:\SYSTEM\...,0,High,Network Policy,placeholder
+WIN-022,Disable Unencrypted Passwords,HKLM:\SYSTEM\...,0,High,Network Policy,placeholder
+WIN-023,Disable AutoRun,HKLM:\SOFTWARE\...,0,High,System Hardening,placeholder
+WIN-024,Disable AutoPlay,HKLM:\SOFTWARE\...,0,Medium,System Hardening,placeholder
+WIN-025,Disable Windows Script Host,HKLM:\SOFTWARE\...,0,Medium,System Hardening,placeholder
+WIN-026,Disable Legacy File Sharing,HKLM:\SYSTEM\...,0,Medium,SMB,placeholder
+WIN-027,Disable PowerShell v2,HKLM:\SYSTEM\...,0,High,PowerShell,placeholder
+WIN-028,Enable PowerShell Logging,HKLM:\SYSTEM\...,1,High,PowerShell,placeholder
+WIN-029,Enable Script Block Logging,HKLM:\SYSTEM\...,1,High,PowerShell,placeholder
+WIN-030,Enable Module Logging,HKLM:\SYSTEM\...,1,High,PowerShell,placeholder
+WIN-031,Disable WinRM if unused,HKLM:\SYSTEM\...,0,Medium,Remote Management,placeholder
+WIN-032,Enforce WinRM HTTPS,HKLM:\SYSTEM\...,1,Medium,Remote Management,placeholder
+WIN-033,Disable Windows Remote Assistance,HKLM:\SYSTEM\...,0,Medium,Remote Assistance,placeholder
+WIN-034,Disable Fax Service,HKLM:\SYSTEM\...,0,Low,Services,placeholder
+WIN-035,Disable XPS Services,HKLM:\SYSTEM\...,0,Low,Services,placeholder
+WIN-036,Disable Print Spooler if no printers,HKLM:\SYSTEM\...,0,High,Services,placeholder
+WIN-037,Disable Windows Defender Tamper Protection,HKLM:\SOFTWARE\...,1,High,Defender,placeholder
+WIN-038,Enable Real-Time Protection,HKLM:\SOFTWARE\...,1,High,Defender,placeholder
+WIN-039,Enable Cloud-Delivered Protection,HKLM:\SOFTWARE\...,1,High,Defender,placeholder
+WIN-040,Enable Automatic Sample Submission,HKLM:\SOFTWARE\...,1,Medium,Defender,placeholder
+WIN-041,Disable Windows Error Reporting,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-042,Disable Telemetry (Basic Only),HKLM:\SOFTWARE\...,1,Medium,Privacy,placeholder
+WIN-043,Enable SmartScreen Filter,HKLM:\SOFTWARE\...,1,Medium,SmartScreen,placeholder
+WIN-044,Enable AppLocker Policy,HKLM:\SOFTWARE\...,1,High,Application Control,placeholder
+WIN-045,Disable Windows Installer for Standard Users,HKLM:\SOFTWARE\...,1,Medium,Application Control,placeholder
+WIN-046,Disable Remote Desktop Printer Redirection,HKLM:\SYSTEM\...,0,Medium,RDP,placeholder
+WIN-047,Disable RDP Clipboard Redirection,HKLM:\SYSTEM\...,0,Medium,RDP,placeholder
+WIN-048,Disable RDP Drive Redirection,HKLM:\SYSTEM\...,0,Medium,RDP,placeholder
+WIN-049,Disable LMCompatibilityLevel < 5,HKLM:\SYSTEM\...,5,High,Authentication,placeholder
+WIN-050,Disable Cached Passwords,HKLM:\SYSTEM\...,0,High,Authentication,placeholder
+WIN-051,Disable Reversible Password Encryption,HKLM:\SYSTEM\...,0,High,Authentication,placeholder
+WIN-052,Disable Local Accounts Remote Login,HKLM:\SYSTEM\...,0,High,Authentication,placeholder
+WIN-053,Disable PowerShell Transcription Bypass,HKLM:\SYSTEM\...,1,Medium,PowerShell,placeholder
+WIN-054,Enable Credential Guard,HKLM:\SYSTEM\...,1,High,Credential Hardening,placeholder
+WIN-055,Enable Secure Boot,HKLM:\SYSTEM\...,1,High,Boot Security,placeholder
+WIN-056,Enable Virtualization Based Security,HKLM:\SYSTEM\...,1,High,Boot Security,placeholder
+WIN-057,Disable Windows To Go Startup Options,HKLM:\SYSTEM\...,0,Low,System Hardening,placeholder
+WIN-058,Enable BitLocker Encryption,HKLM:\SYSTEM\...,1,High,BitLocker,placeholder
+WIN-059,Enforce TPM Use for BitLocker,HKLM:\SYSTEM\...,1,High,BitLocker,placeholder
+WIN-060,Disable BitLocker USB Key Unlock if not needed,HKLM:\SYSTEM\...,0,Medium,BitLocker,placeholder
+WIN-061,Configure TLS 1.2 Enabled,HKLM:\SYSTEM\...,1,High,Network Security,placeholder
+WIN-062,Disable TLS 1.0,HKLM:\SYSTEM\...,0,High,Network Security,placeholder
+WIN-063,Disable SSL 3.0,HKLM:\SYSTEM\...,0,High,Network Security,placeholder
+WIN-064,Disable RC4 Ciphers,HKLM:\SYSTEM\...,0,High,Network Security,placeholder
+WIN-065,Enable AES-GCM Ciphers,HKLM:\SYSTEM\...,1,Medium,Network Security,placeholder
+WIN-066,Disable LM/NTLMv1 Authentication,HKLM:\SYSTEM\...,0,High,Authentication,placeholder
+WIN-067,Configure NTLMv2 Only,HKLM:\SYSTEM\...,1,High,Authentication,placeholder
+WIN-068,Disable Windows Hello Biometrics if unused,HKLM:\SYSTEM\...,0,Low,Biometrics,placeholder
+WIN-069,Disable Windows Spotlight,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-070,Disable Advertising ID,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-071,Disable Cortana,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-072,Disable Location Tracking,HKLM:\SOFTWARE\...,0,Medium,Privacy,placeholder
+WIN-073,Disable App Suggestions,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-074,Disable Cloud Clipboard,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-075,Disable Clipboard History,HKLM:\SOFTWARE\...,0,Medium,Privacy,placeholder
+WIN-076,Disable Remote UAC Restrictions,HKLM:\SYSTEM\...,1,High,UAC,placeholder
+WIN-077,Enable UAC Always Prompt,HKLM:\SYSTEM\...,1,High,UAC,placeholder
+WIN-078,Disable Auto Elevation,HKLM:\SYSTEM\...,0,High,UAC,placeholder
+WIN-079,Disable Admin Approval Mode for Built-in Admin,HKLM:\SYSTEM\...,0,High,UAC,placeholder
+WIN-080,Disable Windows Installer Detection,HKLM:\SYSTEM\...,0,Medium,UAC,placeholder
+WIN-081,Enable Audit Logon Events,HKLM:\SYSTEM\...,1,High,Audit Policy,placeholder
+WIN-082,Enable Audit Policy Change,HKLM:\SYSTEM\...,1,High,Audit Policy,placeholder
+WIN-083,Enable Audit Account Management,HKLM:\SYSTEM\...,1,High,Audit Policy,placeholder
+WIN-084,Enable Audit Process Creation,HKLM:\SYSTEM\...,1,High,Audit Policy,placeholder
+WIN-085,Enable Audit Object Access,HKLM:\SYSTEM\...,1,High,Audit Policy,placeholder
+WIN-086,Enable Audit Privilege Use,HKLM:\SYSTEM\...,1,Medium,Audit Policy,placeholder
+WIN-087,Enable Audit System Events,HKLM:\SYSTEM\...,1,High,Audit Policy,placeholder
+WIN-088,Enable Audit Detailed Tracking,HKLM:\SYSTEM\...,1,Medium,Audit Policy,placeholder
+WIN-089,Enable Audit Directory Service Access,HKLM:\SYSTEM\...,1,Medium,Audit Policy,placeholder
+WIN-090,Enable Audit Authentication Policy Change,HKLM:\SYSTEM\...,1,High,Audit Policy,placeholder
+WIN-091,Enable Windows Firewall Domain Profile,HKLM:\SYSTEM\...,1,High,Firewall,placeholder
+WIN-092,Enable Windows Firewall Private Profile,HKLM:\SYSTEM\...,1,High,Firewall,placeholder
+WIN-093,Enable Windows Firewall Public Profile,HKLM:\SYSTEM\...,1,High,Firewall,placeholder
+WIN-094,Block Inbound Connections By Default,HKLM:\SYSTEM\...,1,High,Firewall,placeholder
+WIN-095,Disable Remote Desktop Firewall Exception,HKLM:\SYSTEM\...,0,Medium,Firewall,placeholder
+WIN-096,Disable File and Printer Sharing Exception,HKLM:\SYSTEM\...,0,Medium,Firewall,placeholder
+WIN-097,Disable Remote Event Log Management Exception,HKLM:\SYSTEM\...,0,Medium,Firewall,placeholder
+WIN-098,Disable ICMP Echo Request (Ping),HKLM:\SYSTEM\...,0,Low,Firewall,placeholder
+WIN-099,Disable Guest SMB Authentication,HKLM:\SYSTEM\...,0,High,SMB,placeholder
+WIN-100,Enable Secure Guest Login,HKLM:\SYSTEM\...,1,Medium,SMB,placeholder
+WIN-101,Disable NetBIOS over TCP/IP,HKLM:\SYSTEM\...,0,Medium,Network,placeholder
+WIN-102,Disable LLMNR,HKLM:\SYSTEM\...,0,Medium,Network,placeholder
+WIN-103,Disable WPAD Auto-Discovery,HKLM:\SYSTEM\...,0,High,Network,placeholder
+WIN-104,Disable Multicast DNS (mDNS),HKLM:\SYSTEM\...,0,Medium,Network,placeholder
+WIN-105,Disable IPv6 If Not Needed,HKLM:\SYSTEM\...,0,Low,Network,placeholder
+WIN-106,Disable Windows Remote Shell,HKLM:\SYSTEM\...,0,Medium,Network,placeholder
+WIN-107,Disable SMB Insecure Guest Auth,HKLM:\SYSTEM\...,0,High,SMB,placeholder
+WIN-108,Disable Windows Media Sharing,HKLM:\SOFTWARE\...,0,Low,Media,placeholder
+WIN-109,Disable Xbox Services,HKLM:\SYSTEM\...,0,Low,Media,placeholder
+WIN-110,Disable Consumer Experience Program,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-111,Disable Default Apps Auto Install,HKLM:\SOFTWARE\...,0,Medium,Privacy,placeholder
+WIN-112,Disable Windows Tips,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-113,Disable Error Reporting Uploads,HKLM:\SOFTWARE\...,0,Low,Privacy,placeholder
+WIN-114,Enable Exploit Protection System Defaults,HKLM:\SYSTEM\...,1,High,Exploit Protection,placeholder
+WIN-115,Enable ASLR Force Randomization,HKLM:\SYSTEM\...,1,High,Exploit Protection,placeholder
