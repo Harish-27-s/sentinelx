@@ -1,0 +1,13 @@
+# CI/CD Placeholder
+name: Placeholder Workflow
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  placeholder:
+    runs-on: windows-latest
+    steps:
+      - name: Placeholder
+        run: echo 'CI/CD coming soon'
