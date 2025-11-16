@@ -1,1 +1,106 @@
-/* Placeholder file for .gitignore */
+# ---------------------------------------
+# SentinelX - Windows Hardening Project
+# .gitignore
+# ---------------------------------------
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.eggs/
+.env/
+.venv/
+venv/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+# PowerShell Temp Files
+*.ps1.orig
+*.ps1.temp
+
+# Logs
+*.log
+agent/logs/
+agent/logs/*.log
+
+# OS-Specific
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Windows Metadata
+*.lnk
+
+# IDE / Editor
+.vscode/
+.vs/
+.idea/
+*.iml
+
+# Build / Output
+build/
+dist/
+*.spec
+
+# Reports
+reports/
+*.pdf
+*.html
+
+# Cache
+.cache/
+.temp/
+*.tmp
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python Packaging
+build/
+dist/
+*.egg
+
+# Bytecode
+__pycache__/
+**/__pycache__/
+
+# Compiled Files
+*.exe
+*.dll
+*.so
+
+# Node Modules (if dashboard ever uses JS)
+node_modules/
+
+# Local settings
+*.local
+*.config
+
+# Sensitive Keys (if using secrets)
+*.pem
+*.key
+*.crt
+
+# SentinelX Evidence Folders
+docs/evidence/*/*backup*.json
+docs/evidence/*/*apply_output.json
+docs/evidence/*/*scan_before.json
+docs/evidence/*/*scan_after.json
+docs/evidence/*/*rollback.json
+
+# Temporary development outputs
+temp/
+tmp/
